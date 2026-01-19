@@ -1,0 +1,7 @@
+﻿  StudentPresenter.cpp
+C:\Users\sasha\Desktop\OOP_Final_Project\OOP_Final_Project\StudentPresenter.cpp(100,31): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\sasha\Desktop\OOP_Final_Project\OOP_Final_Project\StudentPresenter.cpp(120,22): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\sasha\Desktop\OOP_Final_Project\OOP_Final_Project\StudentPresenter.cpp(300,36): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\sasha\Desktop\OOP_Final_Project\OOP_Final_Project\StudentPresenter.cpp(315,35): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\sasha\Desktop\OOP_Final_Project\OOP_Final_Project\StudentPresenter.cpp(319,35): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+  OOP_Final_Project.vcxproj -> C:\Users\sasha\Desktop\OOP_Final_Project\x64\Debug\OOP_Final_Project.exe
